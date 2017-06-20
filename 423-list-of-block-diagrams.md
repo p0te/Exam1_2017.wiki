@@ -8,3 +8,4 @@ please add any that aren't on the list
 * Carrier recovery circuit for BPSK modulation (Exam2013)
 * High level AM Transmitter (ST1 2014)
 * Synthesizer + calcs (ST1 2014)
+* Modern Receiver (ST2 2015)
