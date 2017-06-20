@@ -6,3 +6,5 @@ please add any that aren't on the list
 * Typical FM Transmitter (Exam2014)
 * Doubke heterodyne transmitter (Exam2014)
 * Carrier recovery circuit for BPSK modulation (Exam2013)
+* High level AM Transmitter (ST1 2014)
+* Synthesizer + calcs (ST1 2014)
